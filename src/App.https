@@ -1,0 +1,14 @@
+### Buscar receitas com paginação
+GET https://dummyjson.com/recipes?limit=6&skip=0
+
+### Buscar receitas por nome
+GET https://dummyjson.com/recipes/search?q=pizza
+
+### Buscar receitas ordenadas por nota (descendente)
+GET https://dummyjson.com/recipes?limit=6&skip=0&sortBy=rating&order=desc
+
+### Buscar receitas ordenadas por nota (ascendente)
+GET https://dummyjson.com/recipes?limit=6&skip=0&sortBy=rating&order=asc
+
+### Buscar receitas com filtros combinados
+GET https://dummyjson.com/recipes/search?q=chicken&limit=6&skip=0&sortBy=caloriesPerServing&order=asc
